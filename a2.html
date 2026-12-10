@@ -1,0 +1,48 @@
+<!--
+Activity 2: Aquatic beats party
+
+1. Create a webpage title for the ocean party.
+   Hint: Use h1 to make the title big and clear.
+
+2. Add a short line to introduce the underwater adventure.
+   Hint: Use a paragraph tag before adding media.
+
+3. Add happy background music using the audio tag.
+   Hint: Use controls so users can play and pause the music.
+
+4. Add the music file inside the audio tag.
+   Hint: Use a source tag and connect music.mp3.
+
+5. Add an aquatic animal video using the video tag.
+   Hint: Use controls and loop to make the video playable and repeatable.
+
+6. Add a poster image that appears before the video starts.
+   Hint: Use poster="poster.png" inside the video tag.
+
+7. Keep the music, video, and poster files in the same folder as the HTML file.
+   Hint: Use file names like music.mp3, aqua.mp4, and poster.png.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Document</title>
+</head>
+<body>
+   <center>
+      <h1>Aquatic Party</h1>
+      <p>Hello Divers, Today, we are going to visit an underwater beats party.</p>
+      <audio controls loop>
+         <source src="music.mp3" type="audio/mpeg">
+         Your browser does not support the audio tag.
+      </audio>
+
+      <video width="450" height="450" controls poster="poster.png" loop>
+         <source src="aqua.mp4" type="video/mpeg">
+         Your browser does not support the video tag.
+      </video>
+   </center>
+</body>
+</html>
