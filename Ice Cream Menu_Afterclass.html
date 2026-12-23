@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Ice Cream Menu</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: rgb(235, 130, 235);
+            padding: 30px;
+            text-align: center;
+        }
+
+        h1 { color:blueviolet; }
+
+        h1 + p {
+            background: violet;
+            padding: 10px 20px;
+            border-radius: 8px;
+            color: blueviolet;
+            display: inline-block;
+        }
+
+        ul { padding: 0; margin-top:20px;}
+
+        ul>li {
+            list-style: none;
+            font-size: 18px;
+            font-weight: bold;
+            color: blueviolet;
+            padding: 10px 20px;
+            margin: 6px auto;
+            width: 260px;
+            background: violet;
+            border-radius: 8px;
+        }
+
+        ul li:nth-child(3) {
+            background: rgb(76, 23, 126);
+            color:rgb(194, 129, 255);
+        }
+
+        .dexc {
+            color: #555;
+            margin-top: 20px;
+            font-size: 15px;
+            max-width: 400px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .desc::first-letter {
+            font-size: 220%;
+            color:blueviolet;
+            font-weight: bold;
+        }
+
+        .links { margin-top: 25px;}
+
+        a {
+            color: blueviolet;
+            text-decoration: none;
+            font-size: 15px;
+            margin: 0 12px;
+            padding: 8px 18px;
+            border: 2px solid blueviolet;
+            border-radius: 8px;
+        }
+
+        a:hover {
+            background: blueviolet;
+            color: white
+        }
+    </style>
+</head>
+<body>
+    <h1>My Ice Cream Shop Menu</h1>
+    <p>Pick your favourite ice cream and dig in!</p>
+
+    <ul>
+        <li>Cone Ice cream(Chocolate - Vanilla - Strawberry - Lemon)</li>
+        <li>Cup Ice cream(Chocolate - Vanilla - Strawberry - Lemon)</li>
+        <li>Cookies(Double Chocolate - Chocolate Chip - Double Vanilla) - Chef's Special!</li>
+        <li>Cupcake(Chocolate - Blueberry - Vanilla - Banana)</li>
+        <li>Cake</li>
+    </ul>
+
+    <p class="desc">Every single food item on this menu has its seperate amount of love and nutrition in it.</p>
+
+    <div class="links">
+        <a href="#">Order Now</a>
+        <a href="#">See More</a>
+    </div>
+    
+</body>
+</html>
