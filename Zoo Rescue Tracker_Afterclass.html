@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zoo Rescue Tracker</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color:lightgreen;
+            padding: 65px 30px 30px 30px;
+            min-height: 1800px;
+        }
+        h1, h2 { color: darkgreen;}
+
+        .top-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background-color: darkgreen;
+            color: white;
+            padding: 14px 20px;
+        }
+
+        .list-item {
+            background-color: white;
+            border: 2px solid darkgreen;
+            padding: 10px 20px;
+            margin: 5px 0;
+        }
+
+        .special-note {
+            position: relative;
+            left: 30px;
+            background-color:aquamarine;
+            padding: 10px 20px;
+        }
+
+        .rescue-card {
+            position: relative;
+            background-color: white;
+            border: 3px solid darkgreen;
+            padding: 25px 25px;
+        }
+
+        .badge {
+            position: absolute;
+            top: 8px;
+            right: 8px;
+            background-color: forestgreen;
+            color: white;
+            padding: 4px 8px;
+        }
+
+        .section-label {
+            position: sticky;
+            top:55px;
+            background-color: darkgreen;
+            color: white;
+            padding: 10px 20px;
+            margin: 15px 0 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="top-bar">Zoo Rescue Tracker</div>
+    <h1>Find out how many animal rescues have come to global zoos.</h1>
+    <h2>Static</h2>
+    <div class="list-item">Average Animal rescued: Cats and Dogs.</div>
+    <div class="list-item">Amount of animals rescued to global zoos: Approximately 869,000 animals.</div>
+
+    <h2>Relative</h2>
+    <p>This note shifts right from its normal spot.</p>
+    <div class="special-note">Each and every animal rescued now has their own enclosure and lives a happy life with their kind.</div>
+
+    <h2>Absolute</h2>>
+    <p>The badge is pinned to the corner of the card.</p>
+    <div class="rescue-card">
+        <p>Valentino is a small pup.</p>
+        <div class="badge">pulled from rubble after an earthquake in Ecuador.</div>
+    </div>
+
+    <h2>Sticky</h2>
+
+    <p>Scroll down - the label locks at the top!</p>
+    <div class="section-label">If you see any animals in danger call any of these phone numbers to bring rescue.</div>
+    <div class="list-item"> Southwest Wildlife Conservation Center — (480) 433-5656</div>
+    <div class="list-item">LA Animal Services — (888) 452-7381</div>
+    <div class="list-item"> Humane Animal Rescue — (412) 345-7300</div>
+</body>
+</html>
